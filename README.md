@@ -7,3 +7,5 @@ This is my first GitHub repository. I have recently started learning DevOps, and
 Here, I will be adding hands-on practice files related to Linux, Git/GitHub, Shell scripting, SQL Python basics, and other DevOps-related technologies.
 
 Thank you for your support and encouragement.
+
+Author - Harsh shukla
