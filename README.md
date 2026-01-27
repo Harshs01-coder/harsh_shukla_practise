@@ -8,4 +8,4 @@ Here, I will be adding hands-on practice files related to Linux, Git/GitHub, She
 
 Thank you for your support and encouragement.
 
-Author - Harsh shukla (RECC)
+Author - Harsh shukla
